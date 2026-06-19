@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>QR Code Generator</h1>
+        <p>Create QR Codes instantly</p>
+
+        <input
+            type="text"
+            id="qrText"
+            placeholder="Enter URL or Text"
+        >
+
+        <select id="qrSize">
+            <option value="200">Small (200px)</option>
+            <option value="300">Medium (300px)</option>
+            <option value="400">Large (400px)</option>
+        </select>
+
+        <button onclick="generateQR()">
+            Generate QR
+        </button>
+
+        <div id="qrcode"></div>
+
+        <button id="downloadBtn" onclick="downloadQR()">
+            Download QR
+        </button>
+
+        <div class="developer">
+            <h3>Developed By</h3>
+            <p>Varsha Karumuri</p>
+            <p>varshakarumuri@gmail.com</p>
+        </div>
+
+        <a href="https://digitalheroesco.com" target="_blank">
+            <button class="hero-btn">
+                Built for Digital Heroes
+            </button>
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
